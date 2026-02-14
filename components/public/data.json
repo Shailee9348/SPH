@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Dr. Sarah Smith",
+      "email": "vet@example.com",
+      "password": "password123",
+      "role": "veterinarian",
+      "specialization": "General Practitioner",
+      "avatar": "https://i.pravatar.cc/150?u=vet1",
+      "bio": "Experienced veterinarian with over 10 years of practice in small animal medicine."
+    },
+    {
+      "id": "u2",
+      "name": "John Doe",
+      "email": "owner@example.com",
+      "password": "password123",
+      "role": "pet_owner",
+      "avatar": "https://i.pravatar.cc/150?u=owner1",
+      "address": "123 Pet Lane, Cityville"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Premium Dog Food",
+      "price": 49.99,
+      "category": "Food",
+      "description": "High-protein dry food for adult dogs.",
+      "image": "https://picsum.photos/300/300?random=1",
+      "rating": 4.5
+    },
+    {
+      "id": "p2",
+      "name": "Cat Flea Collar",
+      "price": 15.50,
+      "category": "Health",
+      "description": "Long-lasting protection against fleas and ticks.",
+      "image": "https://picsum.photos/300/300?random=2",
+      "rating": 4.2
+    },
+    {
+      "id": "p3",
+      "name": "Chew Toy Bone",
+      "price": 9.99,
+      "category": "Toys",
+      "description": "Durable rubber chew toy for strong chewers.",
+      "image": "https://picsum.photos/300/300?random=3",
+      "rating": 4.8
+    },
+    {
+      "id": "p4",
+      "name": "Pet Vitamins",
+      "price": 25.00,
+      "category": "Health",
+      "description": "Daily multivitamin supplement for dogs and cats.",
+      "image": "https://picsum.photos/300/300?random=4",
+      "rating": 4.6
+    }
+  ],
+  "petTypes": ["Dog", "Cat", "Bird", "Rabbit", "Hamster"],
+  "pets": [
+    {
+      "id": "pet1",
+      "ownerId": "u2",
+      "name": "Buddy",
+      "type": "Dog",
+      "breed": "Golden Retriever",
+      "age": 3,
+      "weight": "25kg",
+      "image": "https://picsum.photos/200/200?random=5",
+      "medicalHistory": []
+    }
+  ],
+  "appointments": []
+}
